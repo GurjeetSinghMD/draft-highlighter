@@ -4,7 +4,7 @@ A Swift library that highlights phrases for a reader to double-check. It marks d
 
 ## Try the offline exercise
 
-[Download the ZIP](https://github.com/admin-dendria/draft-highlighter/archive/refs/heads/main.zip), unzip it and open `demo.html` in your browser. Use **Highlight 5 phrases** to switch the marks on and off. Open **Reveal the change** after comparing the two passages.
+[Download the ZIP](https://github.com/GurjeetSinghMD/draft-highlighter/archive/refs/heads/main.zip), unzip it and open `demo.html` in your browser. Use **Highlight 5 phrases** to switch the marks on and off. Open **Reveal the change** after comparing the two passages.
 
 | Source | Draft with highlights |
 |---|---|
@@ -60,7 +60,7 @@ The patterns recognize selected English phrases, numeric dates in month/day/year
 
 ## License and support
 
-By [Gurjeet Singh](https://github.com/admin-dendria).
+By [Gurjeet Singh](https://github.com/GurjeetSinghMD).
 
 Released under the [MIT License](./LICENSE). The software is provided “as is,” without warranty of any kind. It provides no medical or legal advice and does not guarantee privacy, security or HIPAA compliance.
 
