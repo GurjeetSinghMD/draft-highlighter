@@ -1,0 +1,90 @@
+<!doctype html>
+<!--
+MIT License
+
+Copyright (c) 2026 Gurjeet Singh
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Draft Highlighter · Proofreading exercise</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0 auto; width:min(980px,90%); background:#f8f7f2; color:#182d30; font:16px/1.55 system-ui,sans-serif}
+header,footer {display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; padding:22px 0; font-size:14px}
+header {border-bottom:1px solid #cbd4ce}
+strong {font-size:18px; letter-spacing:-.5px}
+svg {width:25px; vertical-align:middle; margin-right:8px}
+small,footer {color:#465d5c; font-size:14px}
+h1 {font:normal clamp(36px,5.8vw,62px)/1.04 Georgia,serif; letter-spacing:-.045em; margin:clamp(30px,5vw,60px) 0 12px}
+p {margin:0}
+.intro {color:#445957; font-size:17px; max-width:65ch}
+section {margin:26px 0 38px}
+input {width:19px; height:19px; vertical-align:middle; margin:0 6px 3px 0; accent-color:#006753; cursor:pointer}
+label {cursor:pointer; display:inline-block; padding:8px 0; font-weight:650; color:#005c4d}
+.pair {display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:12px 0 20px}
+article {border:1px solid #c6d0c9; background:white; padding:clamp(18px,3vw,34px); border-radius:14px}
+article+article {border-color:#619e90; background:#f3fcf8}
+h2 {margin:0 0 18px; font-size:13px; text-transform:uppercase; letter-spacing:.13em; color:#425c58}
+article+article h2 {color:#006753}
+article p {font:clamp(21px,2.5vw,26px)/1.65 Georgia,serif}
+input:checked ~ .pair span {background:#ffe591; box-shadow:0 0 0 2px #ffe591; border-radius:2px; text-decoration:underline; text-decoration-color:#926611; text-underline-offset:3px}
+details {padding:0 2px}
+summary {cursor:pointer; color:#005c4d; font-weight:650; padding:10px 0}
+details p {max-width:70ch; padding-bottom:10px}
+footer {border-top:1px solid #cbd4ce}
+:focus-visible {outline:3px solid #18569e; outline-offset:4px}
+@media(max-width:700px){
+  .pair {grid-template-columns:1fr;gap:12px;margin:8px 0}
+  header,footer {padding:14px 0; gap:4px 10px}
+  h2 {margin-bottom:8px}
+  section {margin:14px 0 20px}
+  article p {font-size:20px;line-height:1.5}
+  .intro {font-size:16px}
+}
+</style>
+</head>
+<body>
+<header>
+  <strong><svg aria-hidden="true" viewBox="0 0 28 28" fill="none"><path d="M2 24h20" stroke="#ffcb4c" stroke-width="5"/><path d="m4 20 1-5L18 2l6 6-13 13-5 1Z" fill="#006753"/><path d="m7 13 6 6" stroke="white" stroke-width="2"/></svg>Draft Highlighter</strong>
+  <small>Offline Swift example</small>
+</header>
+<main>
+  <h1>Can you spot the change?</h1>
+  <p class="intro">One number changed in this fictional exercise. Compare the draft with the source. The highlights show where to look. You decide what needs correcting.</p>
+  <section aria-label="Compare the two passages">
+    <input type="checkbox" id="show" checked>
+    <label for="show">Highlight 5 phrases</label>
+    <div class="pair">
+      <article><h2>Source</h2><p>On May 8, 2099 at 9:30 AM, weigh a 2.5 mg sample. Repeat every 2 hours for 3 days.</p></article>
+      <article><h2>Draft</h2><p>On <span title="date">May 8, 2099</span> at <span title="time">9:30 AM</span>, weigh a <span title="quantity">25 mg</span> sample. Repeat <span title="frequency">every 2 hours</span> for <span title="duration">3 days</span>.</p></article>
+    </div>
+    <details>
+      <summary>Reveal the change</summary>
+      <p>The draft says <b>25 mg</b>. The source says <b>2.5 mg</b>. A missing decimal changed the amount tenfold. The Swift rules marked both the changed number and the matching dates and times. This answer was written for the exercise.</p>
+    </details>
+  </section>
+</main>
+<footer><span>Generated with Swift · No data entry</span><span>MIT License · Gurjeet Singh</span></footer>
+</body>
+</html>
